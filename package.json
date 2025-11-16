@@ -1,0 +1,24 @@
+{
+  "name": "hieunodejs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon --exec npx babel-node src/server.js"
+  },
+  "author": "hieu nodejs",
+  "license": "ISC",
+  "dependencies": {
+    "@babel/core": "7.15.4",
+    "@babel/node": "7.15.4",
+    "@babel/preset-env": "7.15.4",
+    "bcryptjs": "2.4.3",
+    "body-parser": "1.19.1",
+    "dotenv": "10.0.0",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "mysql2": "^3.15.3",
+    "nodemon": "2.0.15"
+  }
+}
